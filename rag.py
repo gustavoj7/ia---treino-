@@ -87,5 +87,6 @@ def chat(data: Pergunta):
 
     return {
         "pergunta": data.pergunta,
+        
         "resposta": resposta.content
     }
